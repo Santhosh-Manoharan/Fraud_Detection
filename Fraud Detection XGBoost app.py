@@ -3,7 +3,8 @@ import pandas as pd
 import joblib
 
 # Load your trained XGBoost model
-model_path = r"C:\Users\Santhosh\Documents\BIA\Python\Assignment\Capstone Project_Fraud_Detection\xgboost_best_model.joblib"
+import os
+model_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "xgboost_best_model.joblib")
 model = joblib.load(model_path)
 
 st.set_page_config(page_title="Fraud Detection", layout="centered")
