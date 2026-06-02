@@ -44,7 +44,7 @@ type_features = {
 input_data = pd.DataFrame([{
     'step': int(step),
     'amount': float(amount),
-    'oldbalanceOrg': float(oldbalanceOrig),  # Using the typo version to match your model
+    'oldbalanceOrig': float(oldbalanceOrig),
     'newbalanceOrig': float(newbalanceOrig),
     'oldbalanceDest': float(oldbalanceDest),
     'newbalanceDest': float(newbalanceDest),
@@ -56,7 +56,7 @@ input_data = pd.DataFrame([{
 }])
 
 # Ensure the columns are in the exact order expected by the model
-expected_column_order = ['step', 'amount', 'oldbalanceOrg', 'newbalanceOrig', 
+expected_column_order = ['step', 'amount', 'oldbalanceOrig', 'newbalanceOrig', 
                         'oldbalanceDest', 'newbalanceDest', 'type_CASH_IN', 
                         'type_CASH_OUT', 'type_DEBIT', 'type_PAYMENT', 'type_TRANSFER']
 input_data = input_data[expected_column_order]
